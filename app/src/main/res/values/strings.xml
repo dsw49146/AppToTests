@@ -1,3 +1,53 @@
 <resources>
     <string name="app_name">AppToTests</string>
+
+    <!-- AppRoot -->
+    <string name="app_title_people_store">PeopleStore</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_add">Dodaj</string>
+    <string name="nav_list">Lista</string>
+    <string name="nav_delete">Usuń</string>
+
+    <string name="cd_back">Wstecz</string>
+    <string name="cd_nav_home">Home</string>
+    <string name="cd_nav_add">Dodaj</string>
+    <string name="cd_nav_list">Lista</string>
+    <string name="cd_nav_delete">Usuń</string>
+
+    <!-- HomeScreen -->
+    <string name="home_title">Ekran główny</string>
+    <string name="home_action_add_person">Dodaj osobę</string>
+    <string name="home_action_show_list">Wyświetl listę danych</string>
+    <string name="home_action_delete_person">Usuń osobę</string>
+
+    <!-- AddPersonScreen -->
+    <string name="add_person_title">Dodaj osobę</string>
+    <string name="label_first_name">Imię</string>
+    <string name="label_last_name">Nazwisko</string>
+    <string name="label_birth_date">Data urodzenia (YYYY-MM-DD)</string>
+    <string name="label_phone">Numer telefonu</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_address">Adres</string>
+    <string name="action_save">Zapisz</string>
+
+    <!-- DeletePersonScreen -->
+    <string name="delete_record_title">Usuń rekord</string>
+    <string name="delete_record_id_label">ID rekordu do usunięcia</string>
+    <string name="action_delete_by_id">Usuń po ID</string>
+    <string name="action_delete_all">Usuń wszystko</string>
+    <string name="delete_hint_id_on_list">
+        Podpowiedź: ID zobaczysz na ekranie Listy.
+    </string>
+    <string name="error_invalid_id_number">Podaj poprawne ID (liczba).</string>
+
+    <!-- PeopleListScreen -->
+    <string name="people_list_title">Lista osób</string>
+    <string name="people_list_empty">Brak zapisanych danych.</string>
+
+    <string name="people_list_item_id">ID: %1$d</string>
+    <string name="people_list_item_birth_date">Data ur.: %1$s</string>
+    <string name="people_list_item_phone">Tel: %1$s</string>
+    <string name="people_list_item_email">Email: %1$s</string>
+    <string name="people_list_item_address">Adres: %1$s</string>
 </resources>

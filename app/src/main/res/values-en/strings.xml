@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">AppToTests</string>
+
+    <!-- AppRoot -->
+    <string name="app_title_people_store">PeopleStore</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_list">List</string>
+    <string name="nav_delete">Delete</string>
+
+    <string name="cd_back">Back</string>
+    <string name="cd_nav_home">Home</string>
+    <string name="cd_nav_add">Add</string>
+    <string name="cd_nav_list">List</string>
+    <string name="cd_nav_delete">Delete</string>
+
+    <!-- HomeScreen -->
+    <string name="home_title">Home screen</string>
+    <string name="home_action_add_person">Add person</string>
+    <string name="home_action_show_list">Show data list</string>
+    <string name="home_action_delete_person">Delete person</string>
+
+    <!-- AddPersonScreen -->
+    <string name="add_person_title">Add person</string>
+    <string name="label_first_name">First name</string>
+    <string name="label_last_name">Last name</string>
+    <string name="label_birth_date">Birth date (YYYY-MM-DD)</string>
+    <string name="label_phone">Phone number</string>
+    <string name="label_email">Email</string>
+    <string name="label_address">Address</string>
+    <string name="action_save">Save</string>
+
+    <!-- DeletePersonScreen -->
+    <string name="delete_record_title">Delete record</string>
+    <string name="delete_record_id_label">Record ID to delete</string>
+    <string name="action_delete_by_id">Delete by ID</string>
+    <string name="action_delete_all">Delete all</string>
+    <string name="delete_hint_id_on_list">
+        Tip: You can see the ID on the List screen.
+    </string>
+    <string name="error_invalid_id_number">Enter a valid ID (number).</string>
+
+    <!-- PeopleListScreen -->
+    <string name="people_list_title">People list</string>
+    <string name="people_list_empty">No data saved.</string>
+
+    <string name="people_list_item_id">ID: %1$d</string>
+    <string name="people_list_item_birth_date">Birth date: %1$s</string>
+    <string name="people_list_item_phone">Phone: %1$s</string>
+    <string name="people_list_item_email">Email: %1$s</string>
+    <string name="people_list_item_address">Address: %1$s</string>
+</resources>
